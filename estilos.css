@@ -1,0 +1,982 @@
+
+/* ==============================
+   CONFIGURACIÓN GENERAL
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --rosa: #e8348e;
+    --rosa-claro: #ffb5d9;
+    --morado: #a45bd0;
+    --cyan: #45c8df;
+    --blanco: #ffffff;
+    --negro: #17131b;
+    --gris: #bdb7c2;
+    --fondo: #211927;
+
+    /* DEGRADADO DEL LOGO */
+    --degradado: linear-gradient(
+        90deg,
+        #ff5ca8,
+        #b66cff,
+        #45c8df
+    );
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--fondo);
+    color: var(--blanco);
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+h1, h2 {
+    font-family: 'Lobster', cursive;
+    font-weight: normal;
+}
+
+h1 {
+    font-size: clamp(55px, 9vw, 110px);
+}
+
+h2 {
+    font-size: clamp(35px, 5vw, 65px);
+    margin-bottom: 25px;
+}
+
+/* DEGRADADO EN TÍTULOS */
+
+h1 span,
+h2 span {
+    background: var(--degradado);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.subtitulo {
+    color: var(--cyan);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.boton {
+    display: inline-block;
+    background: var(--rosa);
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+    margin-top: 25px;
+}
+
+.boton:hover {
+    background: var(--morado);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px #e8348e50;
+}
+
+
+/* ==============================
+   MENÚ
+============================== */
+
+.header {
+    width: 100%;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: #17131bdc;
+    backdrop-filter: blur(12px);
+}
+
+/* LOGO JULIA MORÁN CON DEGRADADO */
+
+.logo {
+    font-family: 'Lobster', cursive;
+    font-size: 28px;
+    background: var(--degradado);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    transition: .3s;
+}
+
+.logo span {
+    background: var(--degradado);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.menu a {
+    font-size: 16px;
+    color: white;
+    transition: .3s;
+}
+
+.menu a:hover {
+    color: var(--rosa);
+}
+
+
+/* ==============================
+   PANTALLAS
+============================== */
+
+.pantalla {
+    min-height: 100vh;
+    width: 100%;
+    padding: 120px 8% 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    scroll-margin-top: 0;
+}
+
+.pantalla:nth-of-type(even) {
+    background: #281f30;
+}
+
+.pantalla:nth-of-type(odd) {
+    background: #1c1722;
+}
+
+.contenido {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.numero {
+    position: absolute;
+    bottom: 25px;
+    right: 6%;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--gris);
+}
+
+
+/* ==============================
+   PANTALLA 1: PORTADA
+============================== */
+
+.portada {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    background:
+        radial-gradient(circle at 80% 50%, #a45bd030, transparent 40%),
+        #1c1722;
+}
+
+.portada-texto {
+    padding-right: 30px;
+}
+
+.portada-texto h1 {
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.portada-texto .descripcion {
+    color: var(--gris);
+    max-width: 450px;
+}
+
+.portada-imagen {
+    display: flex;
+    justify-content: center;
+}
+
+.portada-imagen img {
+    max-width: 500px;
+    height: 600px;
+    border-radius: 220px 220px 25px 25px;
+    object-position: center;
+    border: 5px solid #ffffff15;
+    box-shadow: 0 0 50px #a45bd030;
+}
+
+
+/* ==============================
+   PANTALLA 2: EXPLORA
+============================== */
+
+.explora {
+    text-align: center;
+}
+
+.tarjetas-menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.tarjeta {
+    padding: 35px 20px;
+    border: 1px solid #ffffff15;
+    background: #ffffff05;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.tarjeta i {
+    font-size: 35px;
+    color: var(--rosa);
+    margin-bottom: 20px;
+}
+
+.tarjeta h3 {
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    font-size: 13px;
+    color: var(--gris);
+}
+
+.tarjeta:hover {
+    transform: translateY(-10px);
+    background: #e8348e15;
+    border-color: var(--rosa);
+}
+
+
+/* ==============================
+   COLUMNAS
+============================== */
+
+.dos-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.dos-columnas .imagen img {
+    height: 500px;
+    border-radius: 25px;
+}
+
+.dos-columnas .texto p {
+    color: var(--gris);
+    margin-bottom: 15px;
+}
+
+
+/* ==============================
+   PANTALLA 3: BIOGRAFÍA
+============================== */
+
+.biografia .imagen img {
+    border-radius: 25px 100px 25px 25px;
+}
+
+
+/* ==============================
+   PANTALLA 4: TRAYECTORIA
+============================== */
+
+.trayectoria {
+    text-align: center;
+}
+
+.timeline {
+    max-width: 800px;
+    margin: 50px auto 0;
+    text-align: left;
+    border-left: 2px solid var(--rosa);
+    padding-left: 35px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.timeline-item .punto {
+    width: 15px;
+    height: 15px;
+    background: var(--rosa);
+    border-radius: 50%;
+    position: absolute;
+    left: -43px;
+    top: 7px;
+    box-shadow: 0 0 15px var(--rosa);
+}
+
+.timeline-item h3 {
+    color: var(--rosa-claro);
+    margin-bottom: 8px;
+}
+
+.timeline-item p {
+    color: var(--gris);
+}
+
+
+/* ==============================
+   PANTALLA 5: MÚSICA
+============================== */
+
+.musica {
+    text-align: center;
+}
+
+.texto-centro {
+    max-width: 700px;
+    margin: 0 auto 35px;
+    color: var(--gris);
+    text-align: center;
+}
+
+.generos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.genero {
+    padding: 45px 25px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #a45bd025, #e8348e15);
+    border: 1px solid #ffffff12;
+    transition: .3s;
+}
+
+.genero:hover {
+    transform: scale(1.04);
+}
+
+.genero i {
+    font-size: 40px;
+    color: var(--rosa);
+    margin-bottom: 20px;
+}
+
+.genero h3 {
+    margin-bottom: 12px;
+}
+
+.genero p {
+    font-size: 14px;
+    color: var(--gris);
+}
+
+
+/* ==============================
+   PANTALLA 6: CANCIONES
+============================== */
+
+.canciones {
+    text-align: center;
+}
+
+.albumes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.album {
+    background: #ffffff08;
+    padding: 15px;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.album:hover {
+    transform: translateY(-8px);
+}
+
+.album img {
+    height: 280px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.album h3 {
+    margin-bottom: 10px;
+}
+
+.album p {
+    color: var(--gris);
+    font-size: 13px;
+}
+
+
+/* ==============================
+   PANTALLA 7: GALERÍA
+============================== */
+
+.galeria {
+    text-align: center;
+}
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.grid-galeria img {
+    height: 250px;
+    border-radius: 15px;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.grid-galeria img:hover {
+    transform: scale(1.04);
+    filter: brightness(1.15);
+}
+
+
+/* ==============================
+   PANTALLA 8: PRESENTACIONES
+============================== */
+
+.presentaciones .imagen img {
+    height: 480px;
+    border-radius: 20px;
+}
+
+
+/* ==============================
+   PANTALLA 9: VIDEOS
+============================== */
+
+.videos {
+    text-align: center;
+}
+
+.grid-videos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.video-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.video-card img {
+    height: 350px;
+    transition: .4s;
+}
+
+.video-card:hover img {
+    transform: scale(1.06);
+    filter: brightness(.6);
+}
+
+.video-info {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: .3s;
+}
+
+.video-card:hover .video-info {
+    opacity: 1;
+}
+
+.video-info i {
+    font-size: 60px;
+    color: var(--rosa);
+    margin-bottom: 15px;
+}
+
+.video-info h3 {
+    font-size: 18px;
+}
+
+
+/* ==============================
+   PANTALLA 10: MULTIMEDIA
+============================== */
+
+.multimedia .imagen img {
+    height: 450px;
+    border-radius: 20px;
+}
+
+
+/* ==============================
+   PANTALLA 11: NOTICIAS
+============================== */
+
+.noticias {
+    text-align: center;
+}
+
+.noticias-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.noticia {
+    background: #ffffff08;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: left;
+    transition: .3s;
+}
+
+.noticia:hover {
+    transform: translateY(-8px);
+}
+
+.noticia img {
+    height: 270px;
+}
+
+.noticia-texto {
+    padding: 25px;
+}
+
+.noticia-texto span {
+    color: var(--cyan);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.noticia-texto h3 {
+    margin: 15px 0;
+}
+
+.noticia-texto p {
+    color: var(--gris);
+    font-size: 13px;
+}
+
+
+/* ==============================
+   PANTALLA 12: CONCIERTOS
+============================== */
+
+.conciertos {
+    text-align: center;
+}
+
+.evento {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff08;
+    border: 1px solid #ffffff15;
+    border-radius: 20px;
+    text-align: left;
+}
+
+.evento-fecha i {
+    font-size: 45px;
+    color: var(--rosa);
+}
+
+.evento-info {
+    flex: 1;
+}
+
+.evento-info p {
+    color: var(--gris);
+}
+
+
+/* ==============================
+   PANTALLA 13: TIENDA
+============================== */
+
+.tienda {
+    text-align: center;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.producto {
+    background: #ffffff08;
+    padding: 20px;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+}
+
+.producto img {
+    height: 300px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.producto p {
+    color: var(--gris);
+    font-size: 13px;
+}
+
+
+/* ==============================
+   PANTALLA 14: CONTACTO
+============================== */
+
+.datos-contacto {
+    margin-top: 25px;
+}
+
+.datos-contacto p {
+    margin-bottom: 15px;
+}
+
+.datos-contacto i {
+    color: var(--rosa);
+    margin-right: 10px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: #ffffff08;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 15px;
+    background: #ffffff08;
+    border: 1px solid #ffffff20;
+    border-radius: 10px;
+    outline: none;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    border-color: var(--rosa);
+}
+
+.formulario textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.formulario .boton {
+    width: fit-content;
+}
+
+
+/* ==============================
+   PANTALLA 15: FINAL
+============================== */
+
+.final {
+    text-align: center;
+    background:
+        radial-gradient(circle at center, #a45bd040, transparent 60%),
+        #1c1722;
+}
+
+.final-contenido {
+    max-width: 700px;
+}
+
+.final h2 {
+    font-size: clamp(60px, 10vw, 120px);
+}
+
+.frase {
+    color: var(--gris);
+    font-size: 18px;
+    margin: 25px 0;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.redes a {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ffffff30;
+    border-radius: 50%;
+    transition: .3s;
+}
+
+.redes a:hover {
+    background: var(--rosa);
+    transform: translateY(-5px);
+}
+
+.copyright {
+    font-size: 12px;
+    color: var(--gris);
+    margin-top: 50px;
+}
+
+
+/* ==============================
+   RESPONSIVE: TABLET
+============================== */
+
+@media (max-width: 1000px) {
+
+    .header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .pantalla {
+        padding-top: 150px;
+    }
+
+    .portada {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .portada-imagen img {
+        height: 450px;
+    }
+
+    .tarjetas-menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ==============================
+   RESPONSIVE: CELULAR
+============================== */
+
+@media (max-width: 650px) {
+
+    .header {
+        padding: 12px 4%;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .menu {
+        gap: 10px;
+    }
+
+    .menu a {
+        font-size: 10px;
+    }
+
+    .pantalla {
+        padding: 140px 6% 65px;
+    }
+
+    .portada {
+        display: flex;
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .portada-texto {
+        padding: 0;
+    }
+
+    .portada-imagen img {
+        height: 320px;
+        max-width: 300px;
+        margin-bottom: 25px;
+    }
+
+    .portada-texto .descripcion {
+        margin: auto;
+    }
+
+    .dos-columnas {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .dos-columnas .imagen img {
+        height: 350px;
+    }
+
+    .tarjetas-menu {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .tarjeta {
+        padding: 25px 12px;
+    }
+
+    .generos {
+        grid-template-columns: 1fr;
+    }
+
+    .albumes {
+        grid-template-columns: 1fr;
+    }
+
+    .album img {
+        height: 320px;
+    }
+
+    .grid-galeria {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .grid-galeria img {
+        height: 180px;
+    }
+
+    .grid-videos {
+        grid-template-columns: 1fr;
+    }
+
+    .video-card img {
+        height: 250px;
+    }
+
+    .noticias-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .noticia img {
+        height: 230px;
+    }
+
+    .evento {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .productos {
+        grid-template-columns: 1fr;
+    }
+
+    .producto img {
+        height: 250px;
+    }
+
+    .formulario {
+        padding: 20px;
+    }
+
+    .numero {
+        font-size: 10px;
+        bottom: 15px;
+    }
+}
+
+
+/* VIDEOS MUSICALES */
+
+.videos {
+    align-items: start;
+}
+
+.video {
+    overflow: hidden;
+}
+
+.video-contenedor {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.video-contenedor iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}

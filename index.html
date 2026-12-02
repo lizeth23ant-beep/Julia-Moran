@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Julia Morán | La pequeña gigante de la canción</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<script>
+const formulario = document.querySelector("form");
+const mensaje = document.getElementById("mensaje-exito");
+
+formulario.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    mensaje.style.display = "block";
+    formulario.reset();
+});
+</script>
+
+<body>
+
+<!-- MENÚ PRINCIPAL -->
+<header class="header">
+    <a href="#inicio" class="logo">Julia <span>Morán</span></a>
+
+    <nav class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre">Biografía</a>
+        <a href="#musica">Música</a>
+        <a href="#galeria">Galería</a>
+        <a href="#presentaciones">Presentaciones</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+
+<!-- PANTALLA 1: INICIO -->
+<section class="pantalla portada" id="inicio">
+
+    <div class="portada-texto">
+        <p class="subtitulo">La pequeña gigante de la canción</p>
+
+        <h1>Julia <span>Morán</span></h1>
+
+        <p class="descripcion">
+            Una voz que conquista corazones,
+            transmite emociones y llena escenarios.
+        </p>
+
+        <a href="#sobre" class="boton">Conoce su historia</a>
+    </div>
+
+    <div class="portada-imagen">
+        <img src="julia img principal.jpeg" alt="Julia Morán">
+    </div>
+
+    <span class="numero">01 / 15</span>
+</section>
+
+
+<!-- PANTALLA 2: MENÚ EXPLORA -->
+<section class="pantalla explora" id="explora">
+
+    <div class="contenido">
+        <p class="subtitulo">Descubre su universo</p>
+        <h2>Explora <span>Julia Morán</span></h2>
+
+        <div class="tarjetas-menu">
+
+            <a href="#sobre" class="tarjeta">
+                <i class="fa-solid fa-user"></i>
+                <h3>Su historia</h3>
+                <p>Conoce su trayectoria</p>
+            </a>
+
+            <a href="#musica" class="tarjeta">
+                <i class="fa-solid fa-music"></i>
+                <h3>Su música</h3>
+                <p>Descubre sus canciones</p>
+            </a>
+
+            <a href="#galeria" class="tarjeta">
+                <i class="fa-solid fa-camera"></i>
+                <h3>Galería</h3>
+                <p>Momentos especiales</p>
+            </a>
+
+            <a href="#presentaciones" class="tarjeta">
+                <i class="fa-solid fa-microphone"></i>
+                <h3>Presentaciones</h3>
+                <p>Escenarios y conciertos</p>
+            </a>
+
+        </div>
+    </div>
+
+    <span class="numero">02 / 15</span>
+</section>
+
+
+<!-- PANTALLA 3: BIOGRAFÍA -->
+<section class="pantalla biografia" id="sobre">
+
+    <div class="contenido dos-columnas">
+
+        <div class="imagen">
+            <img src="julita.jpg" alt="Retrato de Julia Morán">
+        </div>
+
+        <div class="texto">
+            <p class="subtitulo">Conoce a la artista</p>
+
+            <h2>Una historia llena de <span>música</span></h2>
+
+            <p>
+                Julia Morán es una cantante ecuatoriana reconocida
+                por su talento, carisma y pasión por la música.
+                Desde pequeña sintió un gran amor por el canto.
+            </p>
+
+            <p>
+                A lo largo de su trayectoria ha interpretado
+                diferentes géneros musicales, destacándose
+                especialmente en las cumbias.
+            </p>
+
+            <a href="#trayectoria" class="boton">Conoce más</a>
+        </div>
+
+    </div>
+
+    <span class="numero">03 / 15</span>
+</section>
+
+
+<!-- PANTALLA 4: TRAYECTORIA -->
+<section class="pantalla trayectoria" id="trayectoria">
+
+    <div class="contenido">
+        <p class="subtitulo">Su camino artístico</p>
+        <h2>Una trayectoria de <span>éxitos</span></h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <span class="punto"></span>
+                <h3>Sus inicios</h3>
+                <p>Desde su infancia descubrió su pasión por cantar.</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="punto"></span>
+                <h3>Su crecimiento artístico</h3>
+                <p>Su talento la llevó a compartir su música con el público.</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="punto"></span>
+                <h3>Reconocimiento</h3>
+                <p>Su voz y estilo se convirtieron en parte de su identidad.</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="punto"></span>
+                <h3>Actualidad</h3>
+                <p>Continúa llevando su música a diferentes escenarios.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <span class="numero">04 / 15</span>
+</section>
+
+
+<!-- PANTALLA 5: MÚSICA -->
+<section class="pantalla musica" id="musica">
+
+    <div class="contenido">
+        <p class="subtitulo">Su esencia musical</p>
+        <h2>La música que <span>nos une</span></h2>
+
+        <p class="texto-centro">
+            Cada canción es una historia, un recuerdo
+            y una emoción que conecta con su público.
+        </p>
+
+        <div class="generos">
+
+            <div class="genero">
+                <i class="fa-solid fa-music"></i>
+                <h3>Cumbia</h3>
+                <p>Ritmo, alegría y sabor.</p>
+            </div>
+
+            <div class="genero">
+                <i class="fa-solid fa-heart"></i>
+                <h3>Romántica</h3>
+                <p>Sentimientos expresados con música.</p>
+            </div>
+
+            <div class="genero">
+                <i class="fa-solid fa-star"></i>
+                <h3>Otros géneros</h3>
+                <p>Versatilidad en su interpretación.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <span class="numero">05 / 15</span>
+</section>
+
+
+<!-- PANTALLA 6: CANCIONES -->
+<section class="pantalla canciones" id="canciones">
+
+    <div class="contenido">
+        <p class="subtitulo">Su repertorio</p>
+        <h2>Canciones <span>destacadas</span></h2>
+
+        <div class="albumes">
+
+            <div class="album">
+                <img src="musica fav.png" alt="Portada de canción uno">
+                <h3>Canción destacada 01</h3>
+                <p>Una canción para recordar</p>
+            </div>
+
+            <div class="album">
+                <img src="julia fav.jpg" alt="Portada de canción dos">
+                <h3>Canción destacada 02</h3>
+                <p>Un ritmo que enamora</p>
+            </div>
+
+        </div>
+    </div>
+
+    <span class="numero">06 / 15</span>
+</section>
+
+
+<!-- PANTALLA 7: GALERÍA -->
+<section class="pantalla galeria" id="galeria">
+
+    <div class="contenido">
+        <p class="subtitulo">Momentos inolvidables</p>
+        <h2>Galería <span>fotográfica</span></h2>
+
+        <div class="grid-galeria">
+
+            <img src="julia casa juventud.jpg" alt="Julia Morán fotografía 1">
+            <img src="julia foto.jpg" alt="Julia Morán fotografía 2">
+            <img src="julita.jpg" alt="Julia Morán fotografía 3">
+            
+        </div>
+    </div>
+
+    <span class="numero">07 / 15</span>
+</section>
+
+
+<!-- PANTALLA 8: PRESENTACIONES -->
+<section class="pantalla presentaciones" id="presentaciones">
+
+    <div class="contenido dos-columnas">
+
+        <div class="texto">
+            <p class="subtitulo">En el escenario</p>
+            <h2>Vive sus <span>presentaciones</span></h2>
+
+            <p>
+                La música cobra vida en cada escenario.
+                Julia Morán comparte su energía, talento
+                y emoción con las personas que disfrutan de su música.
+            </p>
+
+            <a href="#conciertos" class="boton">Ver eventos</a>
+        </div>
+
+        <div class="imagen">
+            <img src="julia fav.jpg" alt="Julia Morán en una presentación">
+        </div>
+
+    </div>
+
+    <span class="numero">08 / 15</span>
+</section>
+
+
+<!-- PANTALLA 9: VIDEOS -->
+<section class="pantalla videos" id="videos">
+
+    <div class="contenido">
+        <p class="subtitulo">En movimiento</p>
+        <h2>Videos <span>musicales</span></h2>
+
+        <div class="grid-videos">
+
+            <div class="video-card">
+             <iframe
+                    src="https://www.youtube.com/embed/ID_DEL_VIDEO_1"
+                    title="Video musical de Julia Morán"
+                    allowfullscreen>
+                </iframe>
+
+                <div class="video-info">
+                    <i class="fa-solid fa-circle-play"></i>
+                    <h3>Presentación musical</h3>
+                </div>
+            </div>
+
+            <div class="video-card">
+                
+ <iframe
+                    src="https://www.youtube.com/embed/ID_DEL_VIDEO_1"
+                    title="Video musical de Julia Morán"
+                    allowfullscreen>
+                </iframe>
+
+                <div class="video-info">
+                    <i class="fa-solid fa-circle-play"></i>
+                    <h3>Momentos en el escenario</h3>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <span class="numero">09 / 15</span>
+</section>
+
+
+<!-- PANTALLA 10: MULTIMEDIA -->
+<section class="pantalla multimedia" id="multimedia">
+
+    <div class="contenido dos-columnas">
+
+        <div class="imagen">
+            <img src="julia img principal.jpeg" alt="Contenido multimedia de Julia Morán">
+        </div>
+
+        <div class="texto">
+            <p class="subtitulo">Más cerca de su mundo</p>
+            <h2>Contenido <span>multimedia</span></h2>
+
+            <p>
+                Fotografías, videos, recuerdos y experiencias
+                que permiten conocer más sobre su vida artística.
+            </p>
+
+            <p>
+                Un espacio dedicado a compartir su esencia,
+                su talento y su conexión con la música.
+            </p>
+
+            <a href="#galeria" class="boton">Explorar contenido</a>
+        </div>
+
+    </div>
+
+    <span class="numero">10 / 15</span>
+</section>
+
+
+<!-- PANTALLA 11: NOTICIAS -->
+<section class="pantalla noticias" id="noticias">
+
+    <div class="contenido">
+        <p class="subtitulo">Novedades</p>
+        <h2>Noticias y <span>actualidad</span></h2>
+
+        <div class="noticias-grid">
+
+            <article class="noticia">
+                <img src="julia foto.jpg" alt="Noticia de Julia Morán">
+                <div class="noticia-texto">
+                    <span>Actualidad</span>
+                    <h3>Conoce las novedades de su carrera artística</h3>
+                    <p>Descubre los momentos más recientes de su trayectoria.</p>
+                </div>
+            </article>
+
+            <article class="noticia">
+                <img src="julia casa juventud.jpg" alt="Evento musical">
+                <div class="noticia-texto">
+                    <span>Eventos</span>
+                    <h3>La música continúa llegando a más escenarios</h3>
+                    <p>Momentos que conectan a la artista con su público.</p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+    <span class="numero">11 / 15</span>
+</section>
+
+
+<!-- PANTALLA 12: CONCIERTOS -->
+<section class="pantalla conciertos" id="conciertos">
+
+    <div class="contenido">
+        <p class="subtitulo">Agenda artística</p>
+        <h2>Próximas <span>presentaciones</span></h2>
+
+        <div class="evento">
+
+            <div class="evento-fecha">
+                <i class="fa-solid fa-calendar-days"></i>
+            </div>
+
+            <div class="evento-info">
+                <h3>Próximo evento</h3>
+                <p>Fecha por confirmar</p>
+                <p>Lugar por confirmar</p>
+            </div>
+
+            <a href="#contacto" class="boton">Más información</a>
+
+        </div>
+
+        <p class="texto-centro">
+            Mantente atento a las novedades y próximas presentaciones.
+        </p>
+    </div>
+
+    <span class="numero">12 / 15</span>
+</section>
+
+
+<!-- PANTALLA 13: TIENDA -->
+<section class="pantalla tienda" id="tienda">
+
+    <div class="contenido">
+        <p class="subtitulo">Un recuerdo de tu artista favorita</p>
+        <h2>Espacio <span>fan</span></h2>
+
+        <div class="productos">
+
+            <div class="producto">
+                <img src="regalo.jpg" alt="Producto de Julia Morán">
+                <h3>Recuerdos exclusivos</h3>
+                <p>Detalles especiales para sus seguidores.</p>
+            </div>
+
+            <div class="producto">
+                <img src="merch.jpg" alt="Merchandising de Julia Morán">
+                <h3>Merchandising</h3>
+                <p>Productos inspirados en su música.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <span class="numero">13 / 15</span>
+</section>
+
+
+<!-- PANTALLA 14: CONTACTO -->
+<section class="pantalla contacto" id="contacto">
+
+    <div class="contenido dos-columnas">
+
+        <div class="texto">
+            <p class="subtitulo">Conectemos</p>
+            <h2>Contacto <span>y mensajes</span></h2>
+
+            <p>
+                ¿Quieres conocer más sobre Julia Morán,
+                sus presentaciones o compartir un mensaje?
+            </p>
+
+            <div class="datos-contacto">
+                <p><i class="fa-solid fa-envelope"></i> Juliamoraec@gmail.com</p>
+                <p><i class="fa-solid fa-microphone"></i> Eventos y presentaciones</p>
+            </div>
+        </div>
+
+        <form class="formulario">
+
+            <input type="text" placeholder="Tu nombre">
+
+            <input type="email" placeholder="Tu correo">
+
+            <textarea placeholder="Escribe tu mensaje"></textarea>
+
+            <button type="button" class="boton">
+                Enviar mensaje
+            </button>
+
+                 <p id="mensaje-exito" style="display: none; color: #45c8df; margin-top: 15px;">
+    ¡Mensaje enviado exitosamente! 
+</p>
+
+        </form>
+
+   
+
+    </div>
+
+    <span class="numero">14 / 15</span>
+</section>
+
+
+<!-- PANTALLA 15: FINAL -->
+<section class="pantalla final" id="final">
+
+    <div class="final-contenido">
+
+        <p class="subtitulo">Gracias por formar parte</p>
+
+        <h2>Julia <span>Morán</span></h2>
+
+        <p class="frase">
+            La música une corazones
+            y las voces crean recuerdos.
+        </p>
+
+        <div class="redes">
+
+           
+
+            <a href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="TikTok">
+                <i class="fa-brands fa-tiktok"></i>
+            </a>
+
+           
+        </div>
+
+        <a href="#inicio" class="boton">Volver al inicio</a>
+
+        <p class="copyright">
+            © 2026 Julia Morán | Página artística
+        </p>
+
+    </div>
+
+
+    <span class="numero">15 / 15</span>
+</section>
+
+</body>
+</html>
